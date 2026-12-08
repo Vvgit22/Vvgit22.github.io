@@ -1,0 +1,1332 @@
+{
+  "sessionId": "copilot_8df4c8c2-3134-4645-8f73-9280cee0b29e",
+  "sentAnswers": [
+    {
+      "key": "initial",
+      "text": "ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need. EUR 10k monthly recurring revenue within 12 months, bootstrapped. The founder ran a two-location cafe in Helsinki for four years. Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+    },
+    {
+      "key": "customer",
+      "text": "Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups."
+    },
+    {
+      "key": "business_model",
+      "text": "Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees."
+    },
+    {
+      "key": "stage",
+      "text": "Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+    },
+    {
+      "key": "acquisition",
+      "text": "The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members."
+    },
+    {
+      "key": "market",
+      "text": "Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need."
+    },
+    {
+      "key": "product",
+      "text": "ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups."
+    }
+  ],
+  "steps": [
+    {
+      "label": "start",
+      "state": {
+        "sessionId": "copilot_8df4c8c2-3134-4645-8f73-9280cee0b29e",
+        "stage": "interview",
+        "round": 1,
+        "messages": [],
+        "profile": [
+          {
+            "key": "product",
+            "label": "Product",
+            "value": null
+          },
+          {
+            "key": "customer",
+            "label": "Customer",
+            "value": null
+          },
+          {
+            "key": "business_model",
+            "label": "Business model",
+            "value": null
+          },
+          {
+            "key": "costs",
+            "label": "Costs",
+            "value": null
+          },
+          {
+            "key": "market",
+            "label": "Market",
+            "value": null
+          },
+          {
+            "key": "acquisition",
+            "label": "Acquisition",
+            "value": null
+          },
+          {
+            "key": "goals",
+            "label": "Goals",
+            "value": null
+          },
+          {
+            "key": "stage",
+            "label": "Stage",
+            "value": null
+          }
+        ],
+        "asking": "product",
+        "awaitingConfirmation": false,
+        "confirmed": false
+      }
+    },
+    {
+      "label": "message-0-initial",
+      "state": {
+        "sessionId": "copilot_8df4c8c2-3134-4645-8f73-9280cee0b29e",
+        "stage": "interview",
+        "round": 1,
+        "messages": [
+          {
+            "id": "msg_da68039f-1871-4bbc-bd45-e123570ba8f0",
+            "role": "founder",
+            "text": "ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need. EUR 10k monthly recurring revenue within 12 months, bootstrapped. The founder ran a two-location cafe in Helsinki for four years. Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+          },
+          {
+            "id": "msg_8155882d-6f22-4ed3-a5f4-fa9c7ee7633a",
+            "role": "copilot",
+            "text": "Who are the first customers you would target, where are they, and what do they use for this today?"
+          }
+        ],
+        "profile": [
+          {
+            "key": "product",
+            "label": "Product",
+            "value": "Problem: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent caf…"
+          },
+          {
+            "key": "customer",
+            "label": "Customer",
+            "value": null
+          },
+          {
+            "key": "business_model",
+            "label": "Business model",
+            "value": null
+          },
+          {
+            "key": "costs",
+            "label": "Costs",
+            "value": null
+          },
+          {
+            "key": "market",
+            "label": "Market",
+            "value": null
+          },
+          {
+            "key": "acquisition",
+            "label": "Acquisition",
+            "value": null
+          },
+          {
+            "key": "goals",
+            "label": "Goals",
+            "value": null
+          },
+          {
+            "key": "stage",
+            "label": "Stage",
+            "value": null
+          }
+        ],
+        "asking": "customer",
+        "awaitingConfirmation": false,
+        "confirmed": false
+      }
+    },
+    {
+      "label": "message-1-customer",
+      "state": {
+        "sessionId": "copilot_8df4c8c2-3134-4645-8f73-9280cee0b29e",
+        "stage": "interview",
+        "round": 1,
+        "messages": [
+          {
+            "id": "msg_da68039f-1871-4bbc-bd45-e123570ba8f0",
+            "role": "founder",
+            "text": "ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need. EUR 10k monthly recurring revenue within 12 months, bootstrapped. The founder ran a two-location cafe in Helsinki for four years. Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+          },
+          {
+            "id": "msg_8155882d-6f22-4ed3-a5f4-fa9c7ee7633a",
+            "role": "copilot",
+            "text": "Who are the first customers you would target, where are they, and what do they use for this today?"
+          },
+          {
+            "id": "msg_0a806fdf-656c-4306-a139-abc55f2c7d57",
+            "role": "founder",
+            "text": "Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups."
+          },
+          {
+            "id": "msg_a0a67aef-ffec-4636-ae7f-3abed0aea231",
+            "role": "copilot",
+            "text": "Place your bet: what would you charge and how, and roughly what does one customer, order, request, or location cost you to serve?"
+          }
+        ],
+        "profile": [
+          {
+            "key": "product",
+            "label": "Product",
+            "value": "Problem: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent caf…"
+          },
+          {
+            "key": "customer",
+            "label": "Customer",
+            "value": "Customer: Germany — Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. · Alternative: Spreadsheets, paper rotas and WhatsApp groups"
+          },
+          {
+            "key": "business_model",
+            "label": "Business model",
+            "value": null
+          },
+          {
+            "key": "costs",
+            "label": "Costs",
+            "value": null
+          },
+          {
+            "key": "market",
+            "label": "Market",
+            "value": null
+          },
+          {
+            "key": "acquisition",
+            "label": "Acquisition",
+            "value": null
+          },
+          {
+            "key": "goals",
+            "label": "Goals",
+            "value": null
+          },
+          {
+            "key": "stage",
+            "label": "Stage",
+            "value": null
+          }
+        ],
+        "asking": "business_model",
+        "awaitingConfirmation": false,
+        "confirmed": false
+      }
+    },
+    {
+      "label": "message-2-business_model",
+      "state": {
+        "sessionId": "copilot_8df4c8c2-3134-4645-8f73-9280cee0b29e",
+        "stage": "interview",
+        "round": 1,
+        "messages": [
+          {
+            "id": "msg_da68039f-1871-4bbc-bd45-e123570ba8f0",
+            "role": "founder",
+            "text": "ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need. EUR 10k monthly recurring revenue within 12 months, bootstrapped. The founder ran a two-location cafe in Helsinki for four years. Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+          },
+          {
+            "id": "msg_8155882d-6f22-4ed3-a5f4-fa9c7ee7633a",
+            "role": "copilot",
+            "text": "Who are the first customers you would target, where are they, and what do they use for this today?"
+          },
+          {
+            "id": "msg_0a806fdf-656c-4306-a139-abc55f2c7d57",
+            "role": "founder",
+            "text": "Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups."
+          },
+          {
+            "id": "msg_a0a67aef-ffec-4636-ae7f-3abed0aea231",
+            "role": "copilot",
+            "text": "Place your bet: what would you charge and how, and roughly what does one customer, order, request, or location cost you to serve?"
+          },
+          {
+            "id": "msg_d37bffd3-f855-4bc7-87fa-f622f810523c",
+            "role": "founder",
+            "text": "Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees."
+          },
+          {
+            "id": "msg_992fa192-93ef-4197-8eeb-179a722eea2c",
+            "role": "copilot",
+            "text": "Where are you today — idea, prototype, live users, or revenue — and has anyone shown they would pay?"
+          }
+        ],
+        "profile": [
+          {
+            "key": "product",
+            "label": "Product",
+            "value": "Problem: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent caf…"
+          },
+          {
+            "key": "customer",
+            "label": "Customer",
+            "value": "Customer: Germany — Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. · Alternative: Spreadsheets, paper rotas and WhatsApp groups"
+          },
+          {
+            "key": "business_model",
+            "label": "Business model",
+            "value": "Model: Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. · Pricing: EUR 19 per location per month, flat, no per-user fees"
+          },
+          {
+            "key": "costs",
+            "label": "Costs",
+            "value": null
+          },
+          {
+            "key": "market",
+            "label": "Market",
+            "value": null
+          },
+          {
+            "key": "acquisition",
+            "label": "Acquisition",
+            "value": null
+          },
+          {
+            "key": "goals",
+            "label": "Goals",
+            "value": null
+          },
+          {
+            "key": "stage",
+            "label": "Stage",
+            "value": null
+          }
+        ],
+        "asking": "stage",
+        "awaitingConfirmation": false,
+        "confirmed": false
+      }
+    },
+    {
+      "label": "message-3-stage",
+      "state": {
+        "sessionId": "copilot_8df4c8c2-3134-4645-8f73-9280cee0b29e",
+        "stage": "interview",
+        "round": 1,
+        "messages": [
+          {
+            "id": "msg_da68039f-1871-4bbc-bd45-e123570ba8f0",
+            "role": "founder",
+            "text": "ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need. EUR 10k monthly recurring revenue within 12 months, bootstrapped. The founder ran a two-location cafe in Helsinki for four years. Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+          },
+          {
+            "id": "msg_8155882d-6f22-4ed3-a5f4-fa9c7ee7633a",
+            "role": "copilot",
+            "text": "Who are the first customers you would target, where are they, and what do they use for this today?"
+          },
+          {
+            "id": "msg_0a806fdf-656c-4306-a139-abc55f2c7d57",
+            "role": "founder",
+            "text": "Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups."
+          },
+          {
+            "id": "msg_a0a67aef-ffec-4636-ae7f-3abed0aea231",
+            "role": "copilot",
+            "text": "Place your bet: what would you charge and how, and roughly what does one customer, order, request, or location cost you to serve?"
+          },
+          {
+            "id": "msg_d37bffd3-f855-4bc7-87fa-f622f810523c",
+            "role": "founder",
+            "text": "Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees."
+          },
+          {
+            "id": "msg_992fa192-93ef-4197-8eeb-179a722eea2c",
+            "role": "copilot",
+            "text": "Where are you today — idea, prototype, live users, or revenue — and has anyone shown they would pay?"
+          },
+          {
+            "id": "msg_a61e8f18-1b46-42b9-b0bd-0ad2cb5869a6",
+            "role": "founder",
+            "text": "Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+          },
+          {
+            "id": "msg_af8395b4-6d13-4c72-8420-d4b1639178dc",
+            "role": "copilot",
+            "text": "How will you get your first 100 customers, where do you want this to be in 12 months, and how many potential customers do you believe are in the first market?"
+          }
+        ],
+        "profile": [
+          {
+            "key": "product",
+            "label": "Product",
+            "value": "Problem: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent caf…"
+          },
+          {
+            "key": "customer",
+            "label": "Customer",
+            "value": "Customer: Germany — Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. · Alternative: Spreadsheets, paper rotas and WhatsApp groups"
+          },
+          {
+            "key": "business_model",
+            "label": "Business model",
+            "value": "Model: Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. · Pricing: EUR 19 per location per month, flat, no per-user fees"
+          },
+          {
+            "key": "costs",
+            "label": "Costs",
+            "value": null
+          },
+          {
+            "key": "market",
+            "label": "Market",
+            "value": null
+          },
+          {
+            "key": "acquisition",
+            "label": "Acquisition",
+            "value": null
+          },
+          {
+            "key": "goals",
+            "label": "Goals",
+            "value": null
+          },
+          {
+            "key": "stage",
+            "label": "Stage",
+            "value": "Stage: prototype"
+          }
+        ],
+        "asking": "acquisition",
+        "awaitingConfirmation": false,
+        "confirmed": false
+      }
+    },
+    {
+      "label": "message-4-acquisition",
+      "state": {
+        "sessionId": "copilot_8df4c8c2-3134-4645-8f73-9280cee0b29e",
+        "stage": "interview",
+        "round": 1,
+        "messages": [
+          {
+            "id": "msg_da68039f-1871-4bbc-bd45-e123570ba8f0",
+            "role": "founder",
+            "text": "ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need. EUR 10k monthly recurring revenue within 12 months, bootstrapped. The founder ran a two-location cafe in Helsinki for four years. Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+          },
+          {
+            "id": "msg_8155882d-6f22-4ed3-a5f4-fa9c7ee7633a",
+            "role": "copilot",
+            "text": "Who are the first customers you would target, where are they, and what do they use for this today?"
+          },
+          {
+            "id": "msg_0a806fdf-656c-4306-a139-abc55f2c7d57",
+            "role": "founder",
+            "text": "Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups."
+          },
+          {
+            "id": "msg_a0a67aef-ffec-4636-ae7f-3abed0aea231",
+            "role": "copilot",
+            "text": "Place your bet: what would you charge and how, and roughly what does one customer, order, request, or location cost you to serve?"
+          },
+          {
+            "id": "msg_d37bffd3-f855-4bc7-87fa-f622f810523c",
+            "role": "founder",
+            "text": "Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees."
+          },
+          {
+            "id": "msg_992fa192-93ef-4197-8eeb-179a722eea2c",
+            "role": "copilot",
+            "text": "Where are you today — idea, prototype, live users, or revenue — and has anyone shown they would pay?"
+          },
+          {
+            "id": "msg_a61e8f18-1b46-42b9-b0bd-0ad2cb5869a6",
+            "role": "founder",
+            "text": "Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+          },
+          {
+            "id": "msg_af8395b4-6d13-4c72-8420-d4b1639178dc",
+            "role": "copilot",
+            "text": "How will you get your first 100 customers, where do you want this to be in 12 months, and how many potential customers do you believe are in the first market?"
+          },
+          {
+            "id": "msg_46056d79-ce9c-44bc-bb27-5a0cd604533f",
+            "role": "founder",
+            "text": "The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members."
+          },
+          {
+            "id": "msg_2d9828cc-e153-465b-b727-bc2846c930fd",
+            "role": "copilot",
+            "text": "Which competitors or workarounds should we compare this against, and what do you believe will be meaningfully different?"
+          }
+        ],
+        "profile": [
+          {
+            "key": "product",
+            "label": "Product",
+            "value": "Problem: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent caf…"
+          },
+          {
+            "key": "customer",
+            "label": "Customer",
+            "value": "Customer: Germany — Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. · Alternative: Spreadsheets, paper rotas and WhatsApp groups"
+          },
+          {
+            "key": "business_model",
+            "label": "Business model",
+            "value": "Model: Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. · Pricing: EUR 19 per location per month, flat, no per-user fees"
+          },
+          {
+            "key": "costs",
+            "label": "Costs",
+            "value": null
+          },
+          {
+            "key": "market",
+            "label": "Market",
+            "value": null
+          },
+          {
+            "key": "acquisition",
+            "label": "Acquisition",
+            "value": "Acquisition: The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members."
+          },
+          {
+            "key": "goals",
+            "label": "Goals",
+            "value": null
+          },
+          {
+            "key": "stage",
+            "label": "Stage",
+            "value": "Stage: prototype"
+          }
+        ],
+        "asking": "market",
+        "awaitingConfirmation": false,
+        "confirmed": false
+      }
+    },
+    {
+      "label": "message-5-market",
+      "state": {
+        "sessionId": "copilot_8df4c8c2-3134-4645-8f73-9280cee0b29e",
+        "stage": "interview",
+        "round": 1,
+        "messages": [
+          {
+            "id": "msg_da68039f-1871-4bbc-bd45-e123570ba8f0",
+            "role": "founder",
+            "text": "ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need. EUR 10k monthly recurring revenue within 12 months, bootstrapped. The founder ran a two-location cafe in Helsinki for four years. Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+          },
+          {
+            "id": "msg_8155882d-6f22-4ed3-a5f4-fa9c7ee7633a",
+            "role": "copilot",
+            "text": "Who are the first customers you would target, where are they, and what do they use for this today?"
+          },
+          {
+            "id": "msg_0a806fdf-656c-4306-a139-abc55f2c7d57",
+            "role": "founder",
+            "text": "Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups."
+          },
+          {
+            "id": "msg_a0a67aef-ffec-4636-ae7f-3abed0aea231",
+            "role": "copilot",
+            "text": "Place your bet: what would you charge and how, and roughly what does one customer, order, request, or location cost you to serve?"
+          },
+          {
+            "id": "msg_d37bffd3-f855-4bc7-87fa-f622f810523c",
+            "role": "founder",
+            "text": "Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees."
+          },
+          {
+            "id": "msg_992fa192-93ef-4197-8eeb-179a722eea2c",
+            "role": "copilot",
+            "text": "Where are you today — idea, prototype, live users, or revenue — and has anyone shown they would pay?"
+          },
+          {
+            "id": "msg_a61e8f18-1b46-42b9-b0bd-0ad2cb5869a6",
+            "role": "founder",
+            "text": "Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+          },
+          {
+            "id": "msg_af8395b4-6d13-4c72-8420-d4b1639178dc",
+            "role": "copilot",
+            "text": "How will you get your first 100 customers, where do you want this to be in 12 months, and how many potential customers do you believe are in the first market?"
+          },
+          {
+            "id": "msg_46056d79-ce9c-44bc-bb27-5a0cd604533f",
+            "role": "founder",
+            "text": "The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members."
+          },
+          {
+            "id": "msg_2d9828cc-e153-465b-b727-bc2846c930fd",
+            "role": "copilot",
+            "text": "Which competitors or workarounds should we compare this against, and what do you believe will be meaningfully different?"
+          },
+          {
+            "id": "msg_082d9e9a-a47b-464d-8df0-38dc8cf9cc7f",
+            "role": "founder",
+            "text": "Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need."
+          },
+          {
+            "id": "msg_aba872dd-bdf4-43c3-b51b-6068383249f4",
+            "role": "copilot",
+            "text": "When someone uses the product, what actually happens step by step?"
+          }
+        ],
+        "profile": [
+          {
+            "key": "product",
+            "label": "Product",
+            "value": "Problem: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent caf…"
+          },
+          {
+            "key": "customer",
+            "label": "Customer",
+            "value": "Customer: Germany — Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. · Alternative: Spreadsheets, paper rotas and WhatsApp groups"
+          },
+          {
+            "key": "business_model",
+            "label": "Business model",
+            "value": "Model: Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. · Pricing: EUR 19 per location per month, flat, no per-user fees"
+          },
+          {
+            "key": "costs",
+            "label": "Costs",
+            "value": null
+          },
+          {
+            "key": "market",
+            "label": "Market",
+            "value": "Competitors: Tens of thousands of independent cafes in the Nordics, Germany. Competitors include 7shifts, Deputy, Planday, Papershift, Caspeco, but they often charge per user, include features a small cafe does not need."
+          },
+          {
+            "key": "acquisition",
+            "label": "Acquisition",
+            "value": "Acquisition: The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members."
+          },
+          {
+            "key": "goals",
+            "label": "Goals",
+            "value": null
+          },
+          {
+            "key": "stage",
+            "label": "Stage",
+            "value": "Stage: prototype"
+          }
+        ],
+        "asking": "product",
+        "awaitingConfirmation": false,
+        "confirmed": false
+      }
+    },
+    {
+      "label": "message-6-product",
+      "state": {
+        "sessionId": "copilot_8df4c8c2-3134-4645-8f73-9280cee0b29e",
+        "stage": "interview",
+        "round": 1,
+        "messages": [
+          {
+            "id": "msg_da68039f-1871-4bbc-bd45-e123570ba8f0",
+            "role": "founder",
+            "text": "ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need. EUR 10k monthly recurring revenue within 12 months, bootstrapped. The founder ran a two-location cafe in Helsinki for four years. Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+          },
+          {
+            "id": "msg_8155882d-6f22-4ed3-a5f4-fa9c7ee7633a",
+            "role": "copilot",
+            "text": "Who are the first customers you would target, where are they, and what do they use for this today?"
+          },
+          {
+            "id": "msg_0a806fdf-656c-4306-a139-abc55f2c7d57",
+            "role": "founder",
+            "text": "Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups."
+          },
+          {
+            "id": "msg_a0a67aef-ffec-4636-ae7f-3abed0aea231",
+            "role": "copilot",
+            "text": "Place your bet: what would you charge and how, and roughly what does one customer, order, request, or location cost you to serve?"
+          },
+          {
+            "id": "msg_d37bffd3-f855-4bc7-87fa-f622f810523c",
+            "role": "founder",
+            "text": "Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees."
+          },
+          {
+            "id": "msg_992fa192-93ef-4197-8eeb-179a722eea2c",
+            "role": "copilot",
+            "text": "Where are you today — idea, prototype, live users, or revenue — and has anyone shown they would pay?"
+          },
+          {
+            "id": "msg_a61e8f18-1b46-42b9-b0bd-0ad2cb5869a6",
+            "role": "founder",
+            "text": "Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+          },
+          {
+            "id": "msg_af8395b4-6d13-4c72-8420-d4b1639178dc",
+            "role": "copilot",
+            "text": "How will you get your first 100 customers, where do you want this to be in 12 months, and how many potential customers do you believe are in the first market?"
+          },
+          {
+            "id": "msg_46056d79-ce9c-44bc-bb27-5a0cd604533f",
+            "role": "founder",
+            "text": "The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members."
+          },
+          {
+            "id": "msg_2d9828cc-e153-465b-b727-bc2846c930fd",
+            "role": "copilot",
+            "text": "Which competitors or workarounds should we compare this against, and what do you believe will be meaningfully different?"
+          },
+          {
+            "id": "msg_082d9e9a-a47b-464d-8df0-38dc8cf9cc7f",
+            "role": "founder",
+            "text": "Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need."
+          },
+          {
+            "id": "msg_aba872dd-bdf4-43c3-b51b-6068383249f4",
+            "role": "copilot",
+            "text": "When someone uses the product, what actually happens step by step?"
+          },
+          {
+            "id": "msg_14c3b46f-5903-4ffc-82a5-baf8380af5c1",
+            "role": "founder",
+            "text": "ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups."
+          },
+          {
+            "id": "msg_ef739c32-14fc-4742-8bb9-9f259e96566e",
+            "role": "copilot",
+            "text": "Here is what I understood so far:\n\n- Problem: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need. EUR 10k monthly recurring revenue within 12 months, bootstrapped. The founder ran a two-location cafe in Helsinki for four years. Prototype, informed by the founder running a two-location cafe in Helsinki for four years.\n- Solution: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups.\n- Target customer: geography: Germany — Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups.\n- Current alternative: Spreadsheets, paper rotas and WhatsApp groups\n- Business model: Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees.\n- Pricing evidence: EUR 19 per location per month, flat, no per-user fees\n- Competitor hypotheses: Tens of thousands of independent cafes in the Nordics, Germany. Competitors include 7shifts, Deputy, Planday, Papershift, Caspeco, but they often charge per user, include features a small cafe does not need.\n- Stage: prototype\n- Differentiation: Positioned against competitors that charge per user and include features small cafes do not need, implying simpler, cafe-fit offering. (uncertain)\n- Acquisition strategy: The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members.\n\nStill missing or uncertain: Name, One-liner, Unit costs, Market expectation, Revenue/validation goal, Funding status, Traction evidence, Differentiation.\n\nPlease confirm this summary or correct any field before it is used for market research, competitor analysis, pricing, or checkout generation.",
+            "playback": {
+              "round": 1,
+              "summary": "Confirm what is right or correct what is off. 8 structured fields are still missing or uncertain; they will remain explicit rather than invented.",
+              "fields": [
+                {
+                  "key": "product",
+                  "label": "Product",
+                  "value": "Problem: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent caf…"
+                },
+                {
+                  "key": "customer",
+                  "label": "Customer",
+                  "value": "Customer: Germany — Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. · Alternative: Spreadsheets, paper rotas and WhatsApp groups"
+                },
+                {
+                  "key": "business_model",
+                  "label": "Business model",
+                  "value": "Model: Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. · Pricing: EUR 19 per location per month, flat, no per-user fees"
+                },
+                {
+                  "key": "costs",
+                  "label": "Costs",
+                  "value": null
+                },
+                {
+                  "key": "market",
+                  "label": "Market",
+                  "value": "Competitors: Tens of thousands of independent cafes in the Nordics, Germany. Competitors include 7shifts, Deputy, Planday, Papershift, Caspeco, but they often charge per user, include features a small cafe does not need."
+                },
+                {
+                  "key": "acquisition",
+                  "label": "Acquisition",
+                  "value": "Acquisition: The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members."
+                },
+                {
+                  "key": "goals",
+                  "label": "Goals",
+                  "value": null
+                },
+                {
+                  "key": "stage",
+                  "label": "Stage",
+                  "value": "Stage: prototype"
+                }
+              ]
+            }
+          }
+        ],
+        "profile": [
+          {
+            "key": "product",
+            "label": "Product",
+            "value": "Problem: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent caf…"
+          },
+          {
+            "key": "customer",
+            "label": "Customer",
+            "value": "Customer: Germany — Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. · Alternative: Spreadsheets, paper rotas and WhatsApp groups"
+          },
+          {
+            "key": "business_model",
+            "label": "Business model",
+            "value": "Model: Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. · Pricing: EUR 19 per location per month, flat, no per-user fees"
+          },
+          {
+            "key": "costs",
+            "label": "Costs",
+            "value": null
+          },
+          {
+            "key": "market",
+            "label": "Market",
+            "value": "Competitors: Tens of thousands of independent cafes in the Nordics, Germany. Competitors include 7shifts, Deputy, Planday, Papershift, Caspeco, but they often charge per user, include features a small cafe does not need."
+          },
+          {
+            "key": "acquisition",
+            "label": "Acquisition",
+            "value": "Acquisition: The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members."
+          },
+          {
+            "key": "goals",
+            "label": "Goals",
+            "value": null
+          },
+          {
+            "key": "stage",
+            "label": "Stage",
+            "value": "Stage: prototype"
+          }
+        ],
+        "asking": null,
+        "awaitingConfirmation": true,
+        "confirmed": false
+      }
+    },
+    {
+      "label": "confirm",
+      "state": {
+        "sessionId": "copilot_8df4c8c2-3134-4645-8f73-9280cee0b29e",
+        "stage": "research",
+        "round": 1,
+        "messages": [
+          {
+            "id": "msg_da68039f-1871-4bbc-bd45-e123570ba8f0",
+            "role": "founder",
+            "text": "ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need. EUR 10k monthly recurring revenue within 12 months, bootstrapped. The founder ran a two-location cafe in Helsinki for four years. Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+          },
+          {
+            "id": "msg_8155882d-6f22-4ed3-a5f4-fa9c7ee7633a",
+            "role": "copilot",
+            "text": "Who are the first customers you would target, where are they, and what do they use for this today?"
+          },
+          {
+            "id": "msg_0a806fdf-656c-4306-a139-abc55f2c7d57",
+            "role": "founder",
+            "text": "Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups."
+          },
+          {
+            "id": "msg_a0a67aef-ffec-4636-ae7f-3abed0aea231",
+            "role": "copilot",
+            "text": "Place your bet: what would you charge and how, and roughly what does one customer, order, request, or location cost you to serve?"
+          },
+          {
+            "id": "msg_d37bffd3-f855-4bc7-87fa-f622f810523c",
+            "role": "founder",
+            "text": "Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees."
+          },
+          {
+            "id": "msg_992fa192-93ef-4197-8eeb-179a722eea2c",
+            "role": "copilot",
+            "text": "Where are you today — idea, prototype, live users, or revenue — and has anyone shown they would pay?"
+          },
+          {
+            "id": "msg_a61e8f18-1b46-42b9-b0bd-0ad2cb5869a6",
+            "role": "founder",
+            "text": "Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+          },
+          {
+            "id": "msg_af8395b4-6d13-4c72-8420-d4b1639178dc",
+            "role": "copilot",
+            "text": "How will you get your first 100 customers, where do you want this to be in 12 months, and how many potential customers do you believe are in the first market?"
+          },
+          {
+            "id": "msg_46056d79-ce9c-44bc-bb27-5a0cd604533f",
+            "role": "founder",
+            "text": "The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members."
+          },
+          {
+            "id": "msg_2d9828cc-e153-465b-b727-bc2846c930fd",
+            "role": "copilot",
+            "text": "Which competitors or workarounds should we compare this against, and what do you believe will be meaningfully different?"
+          },
+          {
+            "id": "msg_082d9e9a-a47b-464d-8df0-38dc8cf9cc7f",
+            "role": "founder",
+            "text": "Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need."
+          },
+          {
+            "id": "msg_aba872dd-bdf4-43c3-b51b-6068383249f4",
+            "role": "copilot",
+            "text": "When someone uses the product, what actually happens step by step?"
+          },
+          {
+            "id": "msg_14c3b46f-5903-4ffc-82a5-baf8380af5c1",
+            "role": "founder",
+            "text": "ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups."
+          },
+          {
+            "id": "msg_ef739c32-14fc-4742-8bb9-9f259e96566e",
+            "role": "copilot",
+            "text": "Here is what I understood so far:\n\n- Problem: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need. EUR 10k monthly recurring revenue within 12 months, bootstrapped. The founder ran a two-location cafe in Helsinki for four years. Prototype, informed by the founder running a two-location cafe in Helsinki for four years.\n- Solution: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups.\n- Target customer: geography: Germany — Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups.\n- Current alternative: Spreadsheets, paper rotas and WhatsApp groups\n- Business model: Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees.\n- Pricing evidence: EUR 19 per location per month, flat, no per-user fees\n- Competitor hypotheses: Tens of thousands of independent cafes in the Nordics, Germany. Competitors include 7shifts, Deputy, Planday, Papershift, Caspeco, but they often charge per user, include features a small cafe does not need.\n- Stage: prototype\n- Differentiation: Positioned against competitors that charge per user and include features small cafes do not need, implying simpler, cafe-fit offering. (uncertain)\n- Acquisition strategy: The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members.\n\nStill missing or uncertain: Name, One-liner, Unit costs, Market expectation, Revenue/validation goal, Funding status, Traction evidence, Differentiation.\n\nPlease confirm this summary or correct any field before it is used for market research, competitor analysis, pricing, or checkout generation.",
+            "playback": {
+              "round": 1,
+              "summary": "Confirm what is right or correct what is off. 8 structured fields are still missing or uncertain; they will remain explicit rather than invented.",
+              "fields": [
+                {
+                  "key": "product",
+                  "label": "Product",
+                  "value": "Problem: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent caf…"
+                },
+                {
+                  "key": "customer",
+                  "label": "Customer",
+                  "value": "Customer: Germany — Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. · Alternative: Spreadsheets, paper rotas and WhatsApp groups"
+                },
+                {
+                  "key": "business_model",
+                  "label": "Business model",
+                  "value": "Model: Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. · Pricing: EUR 19 per location per month, flat, no per-user fees"
+                },
+                {
+                  "key": "costs",
+                  "label": "Costs",
+                  "value": null
+                },
+                {
+                  "key": "market",
+                  "label": "Market",
+                  "value": "Competitors: Tens of thousands of independent cafes in the Nordics, Germany. Competitors include 7shifts, Deputy, Planday, Papershift, Caspeco, but they often charge per user, include features a small cafe does not need."
+                },
+                {
+                  "key": "acquisition",
+                  "label": "Acquisition",
+                  "value": "Acquisition: The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members."
+                },
+                {
+                  "key": "goals",
+                  "label": "Goals",
+                  "value": null
+                },
+                {
+                  "key": "stage",
+                  "label": "Stage",
+                  "value": "Stage: prototype"
+                }
+              ]
+            }
+          },
+          {
+            "id": "msg_c1566fa6-3a89-4d58-b84e-ce837dace876",
+            "role": "founder",
+            "text": "Confirmed."
+          },
+          {
+            "id": "msg_8b795526-0bdb-4232-bcba-613c4a98c7ed",
+            "role": "copilot",
+            "text": "Profile confirmed. I generated a grounded research plan with 9 searches across 6 research objectives and started market research in the background.",
+            "progress": {
+              "title": "Market research running",
+              "steps": [
+                {
+                  "label": "Profile confirmed",
+                  "state": "done"
+                },
+                {
+                  "label": "Research plan generated (9 searches)",
+                  "state": "done"
+                },
+                {
+                  "label": "Research competitors, their prices and the market size",
+                  "state": "active",
+                  "note": "running in the background"
+                },
+                {
+                  "label": "Propose pricing for your review",
+                  "state": "pending"
+                },
+                {
+                  "label": "Set up checkout",
+                  "state": "pending"
+                }
+              ]
+            }
+          },
+          {
+            "id": "msg_23501a1c-4b7b-4c4f-87b9-857586dafa18",
+            "role": "system",
+            "text": "Research plan 5c1ff84d69613973 is ready. First search: ShiftSwap is shift scheduling for independent cafes at one flat price per location with Independent cafe owners in Finland Sweden and Germany especially small cafes with about 4 competing products."
+          }
+        ],
+        "profile": [
+          {
+            "key": "product",
+            "label": "Product",
+            "value": "Problem: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent caf…"
+          },
+          {
+            "key": "customer",
+            "label": "Customer",
+            "value": "Customer: Germany — Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. · Alternative: Spreadsheets, paper rotas and WhatsApp groups"
+          },
+          {
+            "key": "business_model",
+            "label": "Business model",
+            "value": "Model: Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. · Pricing: EUR 19 per location per month, flat, no per-user fees"
+          },
+          {
+            "key": "costs",
+            "label": "Costs",
+            "value": null
+          },
+          {
+            "key": "market",
+            "label": "Market",
+            "value": "Competitors: Tens of thousands of independent cafes in the Nordics, Germany. Competitors include 7shifts, Deputy, Planday, Papershift, Caspeco, but they often charge per user, include features a small cafe does not need."
+          },
+          {
+            "key": "acquisition",
+            "label": "Acquisition",
+            "value": "Acquisition: The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members."
+          },
+          {
+            "key": "goals",
+            "label": "Goals",
+            "value": null
+          },
+          {
+            "key": "stage",
+            "label": "Stage",
+            "value": "Stage: prototype"
+          }
+        ],
+        "asking": null,
+        "awaitingConfirmation": false,
+        "confirmed": true,
+        "research": {
+          "status": "ready",
+          "planId": "5c1ff84d69613973",
+          "queryCount": 9,
+          "objectiveCount": 6,
+          "budget": {
+            "max_searches": 12,
+            "reserved_followups": 3,
+            "max_fetches": 12,
+            "results_per_search": 5
+          },
+          "topSearches": [
+            {
+              "id": "q01",
+              "family": "direct",
+              "query": "ShiftSwap is shift scheduling for independent cafes at one flat price per location with Independent cafe owners in Finland Sweden and Germany especially small cafes with about 4 competing products"
+            },
+            {
+              "id": "q02",
+              "family": "pricing",
+              "query": "Tens of thousands of independent cafes in the Nordics official pricing"
+            },
+            {
+              "id": "q03",
+              "family": "indirect",
+              "query": "ShiftSwap is shift scheduling for independent cafes at one flat price per location with Spreadsheets paper rotas and WhatsApp groups alternative workflows"
+            }
+          ],
+          "execution": {
+            "status": "running"
+          }
+        }
+      }
+    },
+    {
+      "label": "refresh-0",
+      "state": {
+        "sessionId": "copilot_8df4c8c2-3134-4645-8f73-9280cee0b29e",
+        "stage": "research",
+        "round": 1,
+        "messages": [
+          {
+            "id": "msg_da68039f-1871-4bbc-bd45-e123570ba8f0",
+            "role": "founder",
+            "text": "ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need. EUR 10k monthly recurring revenue within 12 months, bootstrapped. The founder ran a two-location cafe in Helsinki for four years. Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+          },
+          {
+            "id": "msg_8155882d-6f22-4ed3-a5f4-fa9c7ee7633a",
+            "role": "copilot",
+            "text": "Who are the first customers you would target, where are they, and what do they use for this today?"
+          },
+          {
+            "id": "msg_0a806fdf-656c-4306-a139-abc55f2c7d57",
+            "role": "founder",
+            "text": "Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups."
+          },
+          {
+            "id": "msg_a0a67aef-ffec-4636-ae7f-3abed0aea231",
+            "role": "copilot",
+            "text": "Place your bet: what would you charge and how, and roughly what does one customer, order, request, or location cost you to serve?"
+          },
+          {
+            "id": "msg_d37bffd3-f855-4bc7-87fa-f622f810523c",
+            "role": "founder",
+            "text": "Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees."
+          },
+          {
+            "id": "msg_992fa192-93ef-4197-8eeb-179a722eea2c",
+            "role": "copilot",
+            "text": "Where are you today — idea, prototype, live users, or revenue — and has anyone shown they would pay?"
+          },
+          {
+            "id": "msg_a61e8f18-1b46-42b9-b0bd-0ad2cb5869a6",
+            "role": "founder",
+            "text": "Prototype, informed by the founder running a two-location cafe in Helsinki for four years."
+          },
+          {
+            "id": "msg_af8395b4-6d13-4c72-8420-d4b1639178dc",
+            "role": "copilot",
+            "text": "How will you get your first 100 customers, where do you want this to be in 12 months, and how many potential customers do you believe are in the first market?"
+          },
+          {
+            "id": "msg_46056d79-ce9c-44bc-bb27-5a0cd604533f",
+            "role": "founder",
+            "text": "The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members."
+          },
+          {
+            "id": "msg_2d9828cc-e153-465b-b727-bc2846c930fd",
+            "role": "copilot",
+            "text": "Which competitors or workarounds should we compare this against, and what do you believe will be meaningfully different?"
+          },
+          {
+            "id": "msg_082d9e9a-a47b-464d-8df0-38dc8cf9cc7f",
+            "role": "founder",
+            "text": "Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need."
+          },
+          {
+            "id": "msg_aba872dd-bdf4-43c3-b51b-6068383249f4",
+            "role": "copilot",
+            "text": "When someone uses the product, what actually happens step by step?"
+          },
+          {
+            "id": "msg_14c3b46f-5903-4ffc-82a5-baf8380af5c1",
+            "role": "founder",
+            "text": "ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups."
+          },
+          {
+            "id": "msg_ef739c32-14fc-4742-8bb9-9f259e96566e",
+            "role": "copilot",
+            "text": "Here is what I understood so far:\n\n- Problem: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent cafes in the Nordics and Germany. Competitors include 7shifts, Deputy, Planday, Papershift and Caspeco, but they often charge per user and include features a small cafe does not need. EUR 10k monthly recurring revenue within 12 months, bootstrapped. The founder ran a two-location cafe in Helsinki for four years. Prototype, informed by the founder running a two-location cafe in Helsinki for four years.\n- Solution: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups.\n- Target customer: geography: Germany — Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups.\n- Current alternative: Spreadsheets, paper rotas and WhatsApp groups\n- Business model: Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees.\n- Pricing evidence: EUR 19 per location per month, flat, no per-user fees\n- Competitor hypotheses: Tens of thousands of independent cafes in the Nordics, Germany. Competitors include 7shifts, Deputy, Planday, Papershift, Caspeco, but they often charge per user, include features a small cafe does not need.\n- Stage: prototype\n- Differentiation: Positioned against competitors that charge per user and include features small cafes do not need, implying simpler, cafe-fit offering. (uncertain)\n- Acquisition strategy: The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members.\n\nStill missing or uncertain: Name, One-liner, Unit costs, Market expectation, Revenue/validation goal, Funding status, Traction evidence, Differentiation.\n\nPlease confirm this summary or correct any field before it is used for market research, competitor analysis, pricing, or checkout generation.",
+            "playback": {
+              "round": 1,
+              "summary": "Confirm what is right or correct what is off. 8 structured fields are still missing or uncertain; they will remain explicit rather than invented.",
+              "fields": [
+                {
+                  "key": "product",
+                  "label": "Product",
+                  "value": "Problem: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent caf…"
+                },
+                {
+                  "key": "customer",
+                  "label": "Customer",
+                  "value": "Customer: Germany — Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. · Alternative: Spreadsheets, paper rotas and WhatsApp groups"
+                },
+                {
+                  "key": "business_model",
+                  "label": "Business model",
+                  "value": "Model: Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. · Pricing: EUR 19 per location per month, flat, no per-user fees"
+                },
+                {
+                  "key": "costs",
+                  "label": "Costs",
+                  "value": null
+                },
+                {
+                  "key": "market",
+                  "label": "Market",
+                  "value": "Competitors: Tens of thousands of independent cafes in the Nordics, Germany. Competitors include 7shifts, Deputy, Planday, Papershift, Caspeco, but they often charge per user, include features a small cafe does not need."
+                },
+                {
+                  "key": "acquisition",
+                  "label": "Acquisition",
+                  "value": "Acquisition: The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members."
+                },
+                {
+                  "key": "goals",
+                  "label": "Goals",
+                  "value": null
+                },
+                {
+                  "key": "stage",
+                  "label": "Stage",
+                  "value": "Stage: prototype"
+                }
+              ]
+            }
+          },
+          {
+            "id": "msg_c1566fa6-3a89-4d58-b84e-ce837dace876",
+            "role": "founder",
+            "text": "Confirmed."
+          },
+          {
+            "id": "msg_8b795526-0bdb-4232-bcba-613c4a98c7ed",
+            "role": "copilot",
+            "text": "Profile confirmed. I generated a grounded research plan with 9 searches across 6 research objectives and started market research in the background.",
+            "progress": {
+              "title": "Market research running",
+              "steps": [
+                {
+                  "label": "Profile confirmed",
+                  "state": "done"
+                },
+                {
+                  "label": "Research plan generated (9 searches)",
+                  "state": "done"
+                },
+                {
+                  "label": "Research competitors, their prices and the market size",
+                  "state": "active",
+                  "note": "running in the background"
+                },
+                {
+                  "label": "Propose pricing for your review",
+                  "state": "pending"
+                },
+                {
+                  "label": "Set up checkout",
+                  "state": "pending"
+                }
+              ]
+            }
+          },
+          {
+            "id": "msg_23501a1c-4b7b-4c4f-87b9-857586dafa18",
+            "role": "system",
+            "text": "Research plan 5c1ff84d69613973 is ready. First search: ShiftSwap is shift scheduling for independent cafes at one flat price per location with Independent cafe owners in Finland Sweden and Germany especially small cafes with about 4 competing products."
+          },
+          {
+            "id": "msg_c83b988b-6f48-414c-b609-f21580da44a3",
+            "role": "copilot",
+            "text": "Sample research output loaded with verdict “yes” (4/6 checks passed). coverage met; 10 competitors, 10 with pricing, 1 market-size figure. This is the bundled ShiftSwap example, not live research on your startup, because this server is running in demo research mode.",
+            "progress": {
+              "title": "Sample market research loaded",
+              "steps": [
+                {
+                  "label": "Profile confirmed",
+                  "state": "done"
+                },
+                {
+                  "label": "Research plan generated",
+                  "state": "done"
+                },
+                {
+                  "label": "Sample report and decision loaded",
+                  "state": "done"
+                },
+                {
+                  "label": "Propose pricing for your review",
+                  "state": "pending"
+                },
+                {
+                  "label": "Set up checkout",
+                  "state": "pending"
+                }
+              ]
+            }
+          }
+        ],
+        "profile": [
+          {
+            "key": "product",
+            "label": "Product",
+            "value": "Problem: ShiftSwap is shift scheduling for independent cafes at one flat price per location, with no per-user fees and a price that stays fixed for as long as the cafe stays. Owners lose hours every week to last-minute swap requests in spreadsheets and WhatsApp groups. Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. Hosting and SMS notifications cost about EUR 3.50 per location per month. Tens of thousands of independent caf…"
+          },
+          {
+            "key": "customer",
+            "label": "Customer",
+            "value": "Customer: Germany — Independent cafe owners in Finland, Sweden and Germany, especially small cafes with about 4 to 12 employees. They currently use spreadsheets, paper rotas and WhatsApp groups. · Alternative: Spreadsheets, paper rotas and WhatsApp groups"
+          },
+          {
+            "key": "business_model",
+            "label": "Business model",
+            "value": "Model: Monthly subscription of EUR 19 per location, flat per-location pricing with no per-user fees. · Pricing: EUR 19 per location per month, flat, no per-user fees"
+          },
+          {
+            "key": "costs",
+            "label": "Costs",
+            "value": null
+          },
+          {
+            "key": "market",
+            "label": "Market",
+            "value": "Competitors: Tens of thousands of independent cafes in the Nordics, Germany. Competitors include 7shifts, Deputy, Planday, Papershift, Caspeco, but they often charge per user, include features a small cafe does not need."
+          },
+          {
+            "key": "acquisition",
+            "label": "Acquisition",
+            "value": "Acquisition: The first customers can be reached directly through the local cafe owners association, where the founder sits on the board and has access to about 200 members."
+          },
+          {
+            "key": "goals",
+            "label": "Goals",
+            "value": null
+          },
+          {
+            "key": "stage",
+            "label": "Stage",
+            "value": "Stage: prototype"
+          }
+        ],
+        "asking": null,
+        "awaitingConfirmation": false,
+        "confirmed": true,
+        "research": {
+          "status": "ready",
+          "planId": "5c1ff84d69613973",
+          "queryCount": 9,
+          "objectiveCount": 6,
+          "budget": {
+            "max_searches": 12,
+            "reserved_followups": 3,
+            "max_fetches": 12,
+            "results_per_search": 5
+          },
+          "topSearches": [
+            {
+              "id": "q01",
+              "family": "direct",
+              "query": "ShiftSwap is shift scheduling for independent cafes at one flat price per location with Independent cafe owners in Finland Sweden and Germany especially small cafes with about 4 competing products"
+            },
+            {
+              "id": "q02",
+              "family": "pricing",
+              "query": "Tens of thousands of independent cafes in the Nordics official pricing"
+            },
+            {
+              "id": "q03",
+              "family": "indirect",
+              "query": "ShiftSwap is shift scheduling for independent cafes at one flat price per location with Spreadsheets paper rotas and WhatsApp groups alternative workflows"
+            }
+          ],
+          "execution": {
+            "status": "completed",
+            "mode": "demo",
+            "verdict": "yes",
+            "decision": "build",
+            "coverageMet": true,
+            "competitors": 10,
+            "competitorsWithPricing": 10,
+            "marketSizeFigures": 1,
+            "sample": true,
+            "confidence": null,
+            "evidenceStages": [],
+            "evidenceStopReason": null,
+            "openEvidenceClasses": [],
+            "gapCount": 0,
+            "openQuestionCount": 0
+          }
+        }
+      }
+    }
+  ]
+}

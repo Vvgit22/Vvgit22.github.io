@@ -8,7 +8,7 @@ role: 'Research student'
 team: 'Supervised by Prof Guang Yang, Imperial College London'
 tags: [PyTorch, vision-language models, interpretability, oncology]
 thumbnail: /thumbs/vlm-interpretability.webp
-order: 8
+order: 9
 ---
 
 ## Problem

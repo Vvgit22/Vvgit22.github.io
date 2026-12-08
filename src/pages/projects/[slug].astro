@@ -4,6 +4,7 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import StatusChip from '../../components/StatusChip.astro';
 import Video from '../../components/Video.astro';
+import YouTubeEmbed from '../../components/YouTubeEmbed.astro';
 import JobOsArchitecture from '../../components/JobOsArchitecture.astro';
 import EmgResults from '../../components/EmgResults.astro';
 import { mediaExists, requestPhotos } from '../../lib/media';
@@ -112,6 +113,17 @@ const extras = data.links?.more ?? [];
     <section class="mb-8">
       <h2 class="mb-3 mt-8 text-lg font-semibold">Results</h2>
       <EmgResults />
+    </section>
+  )}
+
+  {project.id === 'tombola' && (
+    <section class="mb-8">
+      <h2 class="mb-3 mt-8 text-lg font-semibold">Hackathon presentation</h2>
+      <YouTubeEmbed
+        id="moJtCuQU0a0"
+        title="Tombola team presentation — Arctic Hack Express"
+        caption="The team's final presentation at the hackathon."
+      />
     </section>
   )}
 

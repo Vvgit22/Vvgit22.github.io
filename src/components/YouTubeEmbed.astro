@@ -1,0 +1,31 @@
+---
+interface Props {
+  id: string;
+  title: string;
+  caption?: string;
+}
+const { id, title, caption } = Astro.props;
+const watchUrl = `https://youtu.be/${id}`;
+---
+
+<figure class="video-embed">
+  <div class="relative aspect-video w-full overflow-hidden rounded border border-neutral-200 bg-black">
+    <iframe
+      src={`https://www.youtube-nocookie.com/embed/${id}`}
+      title={title}
+      loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+      class="absolute inset-0 h-full w-full"></iframe>
+  </div>
+  <figcaption class="mt-2 flex items-baseline justify-between gap-4">
+    {caption && <span class="text-sm text-neutral-600">{caption}</span>}
+    <a
+      href={watchUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="shrink-0 text-sm text-accent underline-offset-2 hover:underline"
+      >Watch on YouTube</a
+    >
+  </figcaption>
+</figure>

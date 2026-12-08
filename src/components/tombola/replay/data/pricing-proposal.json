@@ -1,0 +1,546 @@
+{
+  "schema_version": "pricing-proposal-response/v1",
+  "proposal": {
+    "value_metric": "per_location",
+    "billing_model": "subscription",
+    "currency": "EUR",
+    "monthly_price": 19,
+    "one_time_price": null,
+    "offer_annual": true,
+    "annual_discount_percent": 16.7,
+    "rationale": "Hypothesis: EUR 19 per location per month (or EUR 190 per year, about two months free) is a credible, testable launch price for independent cafes in Finland, Sweden and Germany. Per-location is the right value metric. It matches the cost unit (EUR 3.50 per location per month), it is the product's core promise (no per-user fees), and it is how some direct competitors already charge: tamigo at EUR 15 Essential and EUR 30 Standard, and 7shifts Essentials at USD 44.99 monthly or USD 39.99 billed annually. At EUR 19 the gross margin is about 82%, well above the EUR 11.67 floor. The price sits below the account-based entry plans a small cafe would otherwise buy: Työvuorolista Tiimi 10 at EUR 24, Shiftbase Basic at EUR 30 and Connecteam Basic at USD 35. That supports the message 'simpler and cheaper, and it never goes up.' It also contrasts with per-user tools whose cost scales with headcount: Planday at USD 2.99 per user, Deputy Lite at USD 5 per user and Deputy Pro at USD 9 per user. The price is not set to undercut everything. tamigo Essential is lower at EUR 15, and free tiers exist from 7shifts, Shiftbase and Työvuorolista Mini. So ShiftSwap must win on focus and fit (swap handling, cafe-sized simplicity, the fixed-price promise) rather than on being cheapest. Annual billing is offered because Työvuorolista already discounts annual plans (EUR 216 per year vs EUR 24 per month, a 25% discount) and Connecteam does the same (USD 348 per year vs USD 35 per month). Two months free improves cash flow and reduces small-business churn without going to the 25% maximum. This is the founder's price adopted as a hypothesis, not an optimum. Because the 'fixed for as long as you stay' promise makes any early underpricing permanent for that cohort, the experiment also tests EUR 24 before the price is locked in widely.",
+    "evidence_used": [
+      "tamigo-essential-0",
+      "tamigo-standard-1",
+      "7shifts-free-0",
+      "7shifts-essentials-billed-monthly-1",
+      "7shifts-essentials-billed-annually-2",
+      "ty-vuorolista-mini-0",
+      "ty-vuorolista-tiimi-10-billed-monthly-1",
+      "ty-vuorolista-tiimi-10-billed-annually-2",
+      "shiftbase-free-0",
+      "shiftbase-basic-billed-monthly-1",
+      "connecteam-basic-billed-monthly-0",
+      "connecteam-basic-billed-annually-1",
+      "planday-starter-0",
+      "deputy-lite-0",
+      "deputy-pro-2"
+    ],
+    "warnings": [
+      "No willingness-to-pay, conversion or customer-interview data is in the evidence. The price rests on competitor anchors and the founder's figure only.",
+      "The 'price fixed for as long as the cafe stays' promise is effectively irreversible for each cohort. Validate before scaling acquisition at EUR 19, or reserve the lock for a limited founding cohort.",
+      "USD competitor prices (7shifts, Deputy, Planday, Connecteam) are not FX-converted here. Treat comparisons with them as directional.",
+      "Units differ: per location, per user and per account with staff caps. Comparing against per-user pricing depends on cafe headcount, which is not in the evidence.",
+      "tamigo Essential (EUR 15 per location) is cheaper, and several competitors offer free tiers. Feature parity versus these plans is not established in the evidence.",
+      "Research_confidence is null, and it is not stated which 6 rows make up the market median of EUR 30.91.",
+      "VAT treatment and country-level price sensitivity (FI vs SE vs DE) are not covered by the evidence. SEK display pricing for Sweden may also be needed."
+    ],
+    "confidence": "low",
+    "validation_experiment": {
+      "hypothesis": "Independent cafe owners in FI, SE and DE will convert to a paid per-location plan at EUR 19 per month at a rate that justifies the price. A EUR 24 price would not reduce conversion so much that it lowers revenue per visitor.",
+      "method": "Run a 4-6 week randomized price test. Use two landing-page and checkout variants (EUR 19 vs EUR 24 per location per month, each with the fixed-price promise and an annual option at two months free) driven by the same outreach and ads to independent cafes in the three countries. Target at least 150 qualified cafe visits or demo leads per arm, with a 14-day free trial requiring card capture. Lock the price only for customers who actually convert in each arm. Log annual vs monthly selection and any price objections raised in demos.",
+      "success_metric": "At EUR 19, at least 10% of qualified trial starts convert to paid within 14 days of trial end. If the EUR 24 arm achieves at least 80% of the EUR 19 conversion rate (so revenue per qualified lead is at least as high), move the public launch price to EUR 24. Otherwise keep EUR 19. Secondary target: at least 25% of paying cafes choose annual billing."
+    },
+    "schema_version": "pricing-proposal/v1",
+    "generation_mode": "llm"
+  },
+  "warnings": [
+    "No willingness-to-pay, conversion or customer-interview data is in the evidence. The price rests on competitor anchors and the founder's figure only.",
+    "The 'price fixed for as long as the cafe stays' promise is effectively irreversible for each cohort. Validate before scaling acquisition at EUR 19, or reserve the lock for a limited founding cohort.",
+    "USD competitor prices (7shifts, Deputy, Planday, Connecteam) are not FX-converted here. Treat comparisons with them as directional.",
+    "Units differ: per location, per user and per account with staff caps. Comparing against per-user pricing depends on cafe headcount, which is not in the evidence.",
+    "tamigo Essential (EUR 15 per location) is cheaper, and several competitors offer free tiers. Feature parity versus these plans is not established in the evidence.",
+    "Research_confidence is null, and it is not stated which 6 rows make up the market median of EUR 30.91.",
+    "VAT treatment and country-level price sensitivity (FI vs SE vs DE) are not covered by the evidence. SEK display pricing for Sweden may also be needed."
+  ],
+  "derived": {
+    "cost_floor": 11.67,
+    "annual_price": 189.92
+  },
+  "evidence": {
+    "currency": "EUR",
+    "unit_cost": 3.5,
+    "cost_unit": "location per month",
+    "price_floor": 11.67,
+    "founder_price": 19,
+    "suggested_price": null,
+    "market_prices": {
+      "count": 6,
+      "min": 24,
+      "median": 30.91,
+      "max": 86.4
+    },
+    "market_prices_meaning": "Monthly-equivalent comparable recurring prices in the evidence currency; raw competitor rows may still show their original currency and billing unit",
+    "competitor_prices": [
+      {
+        "id": "7shifts-free-0",
+        "competitor": "7shifts",
+        "plan": "Free",
+        "price": 0,
+        "currency": "USD",
+        "billing_period": "monthly",
+        "unit": "per location",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.7shifts.com/pricing"
+        ]
+      },
+      {
+        "id": "7shifts-essentials-billed-monthly-1",
+        "competitor": "7shifts",
+        "plan": "Essentials (billed monthly)",
+        "price": 44.99,
+        "currency": "USD",
+        "billing_period": "monthly",
+        "unit": "per location",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.7shifts.com/pricing"
+        ]
+      },
+      {
+        "id": "7shifts-essentials-billed-annually-2",
+        "competitor": "7shifts",
+        "plan": "Essentials (billed annually)",
+        "price": 39.99,
+        "currency": "USD",
+        "billing_period": "monthly",
+        "unit": "per location",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.7shifts.com/pricing"
+        ]
+      },
+      {
+        "id": "7shifts-pro-billed-monthly-3",
+        "competitor": "7shifts",
+        "plan": "Pro (billed monthly)",
+        "price": 89.99,
+        "currency": "USD",
+        "billing_period": "monthly",
+        "unit": "per location",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.7shifts.com/pricing"
+        ]
+      },
+      {
+        "id": "7shifts-pro-billed-annually-4",
+        "competitor": "7shifts",
+        "plan": "Pro (billed annually)",
+        "price": 79.99,
+        "currency": "USD",
+        "billing_period": "monthly",
+        "unit": "per location",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.7shifts.com/pricing"
+        ]
+      },
+      {
+        "id": "7shifts-premium-billed-monthly-5",
+        "competitor": "7shifts",
+        "plan": "Premium (billed monthly)",
+        "price": 149.99,
+        "currency": "USD",
+        "billing_period": "monthly",
+        "unit": "per location",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.7shifts.com/pricing"
+        ]
+      },
+      {
+        "id": "7shifts-premium-billed-annually-6",
+        "competitor": "7shifts",
+        "plan": "Premium (billed annually)",
+        "price": 134.99,
+        "currency": "USD",
+        "billing_period": "monthly",
+        "unit": "per location",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.7shifts.com/pricing"
+        ]
+      },
+      {
+        "id": "deputy-lite-0",
+        "competitor": "Deputy",
+        "plan": "Lite",
+        "price": 5,
+        "currency": "USD",
+        "billing_period": "monthly",
+        "unit": "per user",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.deputy.com/pricing"
+        ]
+      },
+      {
+        "id": "deputy-core-1",
+        "competitor": "Deputy",
+        "plan": "Core",
+        "price": 6.5,
+        "currency": "USD",
+        "billing_period": "monthly",
+        "unit": "per user",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.deputy.com/pricing"
+        ]
+      },
+      {
+        "id": "deputy-pro-2",
+        "competitor": "Deputy",
+        "plan": "Pro",
+        "price": 9,
+        "currency": "USD",
+        "billing_period": "monthly",
+        "unit": "per user",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.deputy.com/pricing"
+        ]
+      },
+      {
+        "id": "deputy-messaging-add-on-3",
+        "competitor": "Deputy",
+        "plan": "Messaging+ add-on",
+        "price": 1.95,
+        "currency": "USD",
+        "billing_period": "monthly",
+        "unit": "per user",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.deputy.com/pricing"
+        ]
+      },
+      {
+        "id": "planday-starter-0",
+        "competitor": "Planday",
+        "plan": "Starter",
+        "price": 2.99,
+        "currency": "USD",
+        "billing_period": "monthly",
+        "unit": "per user",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.planday.com/pricing/",
+          "https://planday.com/de/buy-now",
+          "https://planday.com/uk/smb",
+          "https://support.planday.com/hc/en-us/articles/115013662147-Open-shifts-Shift-requests-and-Shift-swaps",
+          "https://planday.com/de/so-funktioniert-es/abwesenheits-und-urlaubsmanagement/abwesenheitsmanagement"
+        ]
+      },
+      {
+        "id": "papershift-core-16-mitarbeiter-0",
+        "competitor": "Papershift",
+        "plan": "Core (16 Mitarbeiter)",
+        "price": 57.6,
+        "currency": "EUR",
+        "billing_period": "monthly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.papershift.com/preise",
+          "https://help.papershift.com/de/erste-schritte/012"
+        ]
+      },
+      {
+        "id": "papershift-premium-16-mitarbeiter-1",
+        "competitor": "Papershift",
+        "plan": "Premium (16 Mitarbeiter)",
+        "price": 86.4,
+        "currency": "EUR",
+        "billing_period": "monthly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.papershift.com/preise",
+          "https://help.papershift.com/de/erste-schritte/012"
+        ]
+      },
+      {
+        "id": "papershift-professional-16-mitarbeiter-2",
+        "competitor": "Papershift",
+        "plan": "Professional (16 Mitarbeiter)",
+        "price": 129.6,
+        "currency": "EUR",
+        "billing_period": "monthly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.papershift.com/preise",
+          "https://help.papershift.com/de/erste-schritte/012"
+        ]
+      },
+      {
+        "id": "shiftbase-free-0",
+        "competitor": "Shiftbase",
+        "plan": "Free",
+        "price": 0,
+        "currency": "EUR",
+        "billing_period": "monthly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.shiftbase.com/pricing"
+        ]
+      },
+      {
+        "id": "shiftbase-basic-billed-monthly-1",
+        "competitor": "Shiftbase",
+        "plan": "Basic (billed monthly)",
+        "price": 30,
+        "currency": "EUR",
+        "billing_period": "monthly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.shiftbase.com/pricing"
+        ]
+      },
+      {
+        "id": "shiftbase-premium-billed-monthly-2",
+        "competitor": "Shiftbase",
+        "plan": "Premium (billed monthly)",
+        "price": 75,
+        "currency": "EUR",
+        "billing_period": "monthly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://www.shiftbase.com/pricing"
+        ]
+      },
+      {
+        "id": "tamigo-essential-0",
+        "competitor": "tamigo",
+        "plan": "Essential",
+        "price": 15,
+        "currency": "EUR",
+        "billing_period": "monthly",
+        "unit": "per location",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://europeanpurpose.com/tool/tamigo",
+          "https://capterra.com/p/160334/Tamigo",
+          "https://www.tamigo.com/pricing",
+          "https://tamigo.com/support",
+          "https://tamigo.com/landings/optimize-staff-operations-in-restaurants-and-caf%C3%A9s"
+        ]
+      },
+      {
+        "id": "tamigo-standard-1",
+        "competitor": "tamigo",
+        "plan": "Standard",
+        "price": 30,
+        "currency": "EUR",
+        "billing_period": "monthly",
+        "unit": "per location",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://europeanpurpose.com/tool/tamigo",
+          "https://capterra.com/p/160334/Tamigo",
+          "https://www.tamigo.com/pricing",
+          "https://tamigo.com/support",
+          "https://tamigo.com/landings/optimize-staff-operations-in-restaurants-and-caf%C3%A9s"
+        ]
+      },
+      {
+        "id": "tamigo-advanced-premium-2",
+        "competitor": "tamigo",
+        "plan": "Advanced / Premium",
+        "price": null,
+        "currency": "EUR",
+        "billing_period": "monthly",
+        "unit": "per location",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://europeanpurpose.com/tool/tamigo",
+          "https://capterra.com/p/160334/Tamigo",
+          "https://www.tamigo.com/pricing",
+          "https://tamigo.com/support",
+          "https://tamigo.com/landings/optimize-staff-operations-in-restaurants-and-caf%C3%A9s"
+        ]
+      },
+      {
+        "id": "ty-vuorolista-mini-0",
+        "competitor": "Työvuorolista",
+        "plan": "Mini",
+        "price": 0,
+        "currency": "EUR",
+        "billing_period": "monthly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://tyovuorolista.fi/llms.txt"
+        ]
+      },
+      {
+        "id": "ty-vuorolista-tiimi-10-billed-monthly-1",
+        "competitor": "Työvuorolista",
+        "plan": "Tiimi 10 (billed monthly)",
+        "price": 24,
+        "currency": "EUR",
+        "billing_period": "monthly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://tyovuorolista.fi/llms.txt"
+        ]
+      },
+      {
+        "id": "ty-vuorolista-tiimi-10-billed-annually-2",
+        "competitor": "Työvuorolista",
+        "plan": "Tiimi 10 (billed annually)",
+        "price": 216,
+        "currency": "EUR",
+        "billing_period": "yearly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://tyovuorolista.fi/llms.txt"
+        ]
+      },
+      {
+        "id": "ty-vuorolista-tiimi-25-billed-monthly-3",
+        "competitor": "Työvuorolista",
+        "plan": "Tiimi 25 (billed monthly)",
+        "price": 49,
+        "currency": "EUR",
+        "billing_period": "monthly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://tyovuorolista.fi/llms.txt"
+        ]
+      },
+      {
+        "id": "ty-vuorolista-tiimi-25-billed-annually-4",
+        "competitor": "Työvuorolista",
+        "plan": "Tiimi 25 (billed annually)",
+        "price": 441,
+        "currency": "EUR",
+        "billing_period": "yearly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://tyovuorolista.fi/llms.txt"
+        ]
+      },
+      {
+        "id": "ty-vuorolista-tiimi-50-billed-monthly-5",
+        "competitor": "Työvuorolista",
+        "plan": "Tiimi 50 (billed monthly)",
+        "price": 119,
+        "currency": "EUR",
+        "billing_period": "monthly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://tyovuorolista.fi/llms.txt"
+        ]
+      },
+      {
+        "id": "ty-vuorolista-tiimi-100-billed-monthly-6",
+        "competitor": "Työvuorolista",
+        "plan": "Tiimi 100 (billed monthly)",
+        "price": 249,
+        "currency": "EUR",
+        "billing_period": "monthly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://tyovuorolista.fi/hinnoittelu",
+          "https://tyovuorolista.fi/llms.txt"
+        ]
+      },
+      {
+        "id": "connecteam-basic-billed-monthly-0",
+        "competitor": "Connecteam",
+        "plan": "Basic (billed monthly)",
+        "price": 35,
+        "currency": "USD",
+        "billing_period": "monthly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://help.connecteam.com/en/articles/2598444-yearly-plans-with-connecteam",
+          "https://help.connecteam.com/en/articles/6410944-the-small-business-plan",
+          "https://help.connecteam.com/en/articles/8343725-seat-pricing"
+        ]
+      },
+      {
+        "id": "connecteam-basic-billed-annually-1",
+        "competitor": "Connecteam",
+        "plan": "Basic (billed annually)",
+        "price": 348,
+        "currency": "USD",
+        "billing_period": "yearly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://help.connecteam.com/en/articles/2598444-yearly-plans-with-connecteam",
+          "https://help.connecteam.com/en/articles/6410944-the-small-business-plan",
+          "https://help.connecteam.com/en/articles/8343725-seat-pricing"
+        ]
+      },
+      {
+        "id": "connecteam-advanced-billed-monthly-2",
+        "competitor": "Connecteam",
+        "plan": "Advanced (billed monthly)",
+        "price": 59,
+        "currency": "USD",
+        "billing_period": "monthly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://help.connecteam.com/en/articles/2598444-yearly-plans-with-connecteam",
+          "https://help.connecteam.com/en/articles/6410944-the-small-business-plan",
+          "https://help.connecteam.com/en/articles/8343725-seat-pricing"
+        ]
+      },
+      {
+        "id": "connecteam-advanced-billed-annually-3",
+        "competitor": "Connecteam",
+        "plan": "Advanced (billed annually)",
+        "price": 588,
+        "currency": "USD",
+        "billing_period": "yearly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://help.connecteam.com/en/articles/2598444-yearly-plans-with-connecteam",
+          "https://help.connecteam.com/en/articles/6410944-the-small-business-plan",
+          "https://help.connecteam.com/en/articles/8343725-seat-pricing"
+        ]
+      },
+      {
+        "id": "connecteam-expert-billed-monthly-4",
+        "competitor": "Connecteam",
+        "plan": "Expert (billed monthly)",
+        "price": 119,
+        "currency": "USD",
+        "billing_period": "monthly",
+        "unit": "per account",
+        "monthly_typical": null,
+        "source_urls": [
+          "https://help.connecteam.com/en/articles/2598444-yearly-plans-with-connecteam",
+          "https://help.connecteam.com/en/articles/6410944-the-small-business-plan",
+          "https://help.connecteam.com/en/articles/8343725-seat-pricing"
+        ]
+      }
+    ],
+    "unnormalized_prices": [],
+    "research_confidence": null,
+    "open_questions": [],
+    "warnings": []
+  }
+}

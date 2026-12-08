@@ -10,7 +10,7 @@ tags: [Python, fMRI, PCA, manifold learning, information theory]
 links:
   demo: /manifold/
 thumbnail: /thumbs/neural-manifolds.webp
-order: 3
+order: 4
 ---
 
 ## Problem
