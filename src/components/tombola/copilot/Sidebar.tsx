@@ -31,10 +31,10 @@ export function Sidebar({ sessions, activeId, onSelect, onNew, profile, asking, 
   return (
     <aside className={styles.sidebar} data-open={open} aria-label="Ideas">
       <div className={styles.sideTop}>
-        <span className={styles.wordmark}>
+        <a className={styles.wordmark} href="/projects/tombola/" title="About this project">
           <BrainGlyph cols={9} rows={4} fontPx={5} working={working} color={working ? TONE.signal : TONE.idle} />
           tombola
-        </span>
+        </a>
         <button type="button" className={styles.drawerClose} onClick={onClose}>
           <CloseIcon />
           <span className="sr-only">Close the sidebar</span>
