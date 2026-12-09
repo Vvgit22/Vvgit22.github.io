@@ -47,7 +47,7 @@ function stepWithMessages(count: number): RecordedStep | undefined {
 const confirmStep = steps.find((s) => s.label === "confirm")!;
 const finalRefresh = steps.find((s) => s.label.startsWith("refresh"))!;
 
-const RESEARCH_TITLE = "Sample market research loaded";
+const RESEARCH_TITLE = "Sample research findings loaded";
 
 /** A research frame: the recorded final refresh with execution/steps rewritten. */
 function researchFrame(executionStatus: "running" | "completed", stepStates: ProgressStep["state"][]): InterviewState {
@@ -56,6 +56,9 @@ function researchFrame(executionStatus: "running" | "completed", stepStates: Pro
   if (execution) execution.status = executionStatus;
   const last = frame.messages.at(-1);
   if (last?.progress) {
+    // The recorded frame is titled "Sample market research loaded"; display the
+    // agent-framed wording (also the matcher researchProgressOf looks for).
+    last.progress.title = RESEARCH_TITLE;
     last.progress.steps = last.progress.steps.map((s, i) => ({ ...s, state: stepStates[i] ?? s.state }));
   }
   return frame;
@@ -97,7 +100,7 @@ export const replayClient: CopilotClient = {
       title: "Locking in your profile",
       steps: [
         { label: "Saving the confirmed profile", state: "active" },
-        { label: "Starting market research", state: "pending" },
+        { label: "Releasing the research agent", state: "pending" },
       ],
     });
     await wait(CONFIRM_MS);

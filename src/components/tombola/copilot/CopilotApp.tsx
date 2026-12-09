@@ -47,7 +47,7 @@ const MODES: { mode: StartMode; label: string }[] = [
 const HEADING: Record<StartMode, { title: string; lede: string }> = {
   chat: {
     title: "Tell me about your startup.",
-    lede: "I'll ask about seven things, play back what I understood, and research the market once you confirm it.",
+    lede: "I'll ask about seven things, play back what I understood, and send a research agent onto the live web once you confirm it.",
   },
   website: {
     title: "Paste your startup's website.",
